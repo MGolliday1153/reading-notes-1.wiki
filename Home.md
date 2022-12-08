@@ -1,0 +1,8 @@
+Welcome to the reading-notes-1 wiki!
+    The help desk professional is often the “face” of the IT staff that customers see and, right or wrong, customers often make judgments about the entire organization based on their interactions with a help desk professional.  While most organizations have several tiers or levels of support personnel, the help desk is the first line of support for users. When users experience a problem, they contact the help desk first.   Many people think that help desk technicians only need the technical skills required to solve problems. However, successful help desk technicians require a wide range of skillsets. These skillsets are often categorized as hard skills and soft skills.  Hard skills are specific, measurable skills such as configuring and troubleshooting systems. Soft skills refer to the ability to communicate effectively with others. In short, hard skills can often get you an interview while soft skills can get you the job.  Critical thinking is another soft skill that makes a world of difference in job performance.  
+
+Actively thinking. A person uses their intelligence, experience, knowledge, and skills to explore a problem and identify a solution.
+Asking. Critical thinkers often ask themselves questions about a problem or challenge, and then seek out the answer.
+Changing perspectives. Many problems are easily resolved by looking at them from a different perspective.
+Evaluating evidence or symptoms. The critical thinker is able to use reason to evaluate existing facts to come to a substantiated conclusion.
+I think the help desk is a very big part in cybersecurity and helps alot of people on a day to day basis. 
